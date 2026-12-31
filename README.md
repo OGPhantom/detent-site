@@ -8,7 +8,7 @@ branch root.
 - `features.html` — every feature on the real app screens
 - `assets/` — styles and scripts shared by the two pages above (live phones,
   step-by-step scrolling, feature demos)
-- `img/` — app screens, the icon and the link preview image (`og.png`)
+- `img/` — app screens, the icon and the link preview image (`share.png`, the same picture as the LinkedIn cover)
 - `privacy.html` — privacy policy (App Store Connect › App Privacy › Privacy Policy URL)
 - `support.html` — support page (App Store Connect › version › Support URL)
 - `style.css` — styles for the privacy and support pages
